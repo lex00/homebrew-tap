@@ -1,35 +1,36 @@
 class Gp < Formula
   desc "Game Printer tool: port old games, make themes and new games, play in a browser"
   homepage "https://lex00.github.io/gameprinter/"
-  version "0.1.10"
+  version "0.1.11"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/lex00/gameprinter/releases/download/v0.1.10/gp-aarch64-apple-darwin.tar.gz"
-      sha256 "ecacf6c093515a3f6650f4a0c91b8b85f56961edcb3cd94f4cdcd71d25799797"
+      url "https://github.com/lex00/gameprinter/releases/download/v0.1.11/gp-aarch64-apple-darwin.tar.gz"
+      sha256 "5fb1d13ab7cae701bc03f77557cdc66bd39fd7aa0718ca8ed9e96c41819acca1"
     end
     on_intel do
-      url "https://github.com/lex00/gameprinter/releases/download/v0.1.10/gp-x86_64-apple-darwin.tar.gz"
-      sha256 "bbcfdc81635bb8b171a57ffeec5e05eeda2574e35c62000b58b924bdf9720673"
+      url "https://github.com/lex00/gameprinter/releases/download/v0.1.11/gp-x86_64-apple-darwin.tar.gz"
+      sha256 "99e211103d37f430f503d880e30737e247cd01cd413e84dcaf2a55bbfecf6f65"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lex00/gameprinter/releases/download/v0.1.10/gp-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8ed094f00f18c3f64be2b7d93b4a1c97cad9b3bb7d9391e7dbd6497689e41c16"
+      url "https://github.com/lex00/gameprinter/releases/download/v0.1.11/gp-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d14115e54dcc6118f70af065698c9b997b896df811e03814486e0a4430f87c5f"
     end
     on_intel do
-      url "https://github.com/lex00/gameprinter/releases/download/v0.1.10/gp-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2a96eabfadfdc02a94c1fba543e66611a31fd3d610867eb75516819cdff53fb0"
+      url "https://github.com/lex00/gameprinter/releases/download/v0.1.11/gp-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4cfa31f5e399855f6fb82e48e5203e89632dec072c90176f13ed5fff793a03f2"
     end
   end
 
   def install
     bin.install "gp"
     doc.install "README.txt"
-    # The archives up to 0.1.10 went out without this file (issue 1).
+    # The archives up to 0.1.10 went out without this file (homebrew-tap
+    # issue 1); scripts/release/check-archive.sh now refuses one without it.
     doc.install "THIRD-PARTY.md" if File.exist?("THIRD-PARTY.md")
   end
 

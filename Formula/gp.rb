@@ -1,13 +1,13 @@
 class Gp < Formula
   desc "Game Printer tool: port old games, make themes and new games, play in a browser"
   homepage "https://lex00.github.io/gameprinter/"
-  version "0.1.17"
+  version "0.1.18"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/lex00/gameprinter/releases/download/v0.1.17/gp-aarch64-apple-darwin.tar.gz"
-      sha256 "08bad0eecdf62f7a8385d2a83826e7ad621019be8734c5afb1dc4099b4a53f19"
+      url "https://github.com/lex00/gameprinter/releases/download/v0.1.18/gp-aarch64-apple-darwin.tar.gz"
+      sha256 "7c324b39c7a1331bf7cbcfc3d01e38d73ae6bb83eb989d1e883cc8af418be971"
     end
     # No Intel Mac build: build gp from source there.
     depends_on arch: :arm64
@@ -15,12 +15,12 @@ class Gp < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/lex00/gameprinter/releases/download/v0.1.17/gp-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4974464c1cd0d7ae4b1fa59e82a1022b6da83db0ce22a9e07a6b0c36880e8d73"
+      url "https://github.com/lex00/gameprinter/releases/download/v0.1.18/gp-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9f91667d84cf2ff66666fc15888585207c5a4020c8fd29d629750adb88d46340"
     end
     on_intel do
-      url "https://github.com/lex00/gameprinter/releases/download/v0.1.17/gp-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "201ee8701f5d5d245282fa40b59f545c8397ef4966a09dc0e78b5d77124bbde1"
+      url "https://github.com/lex00/gameprinter/releases/download/v0.1.18/gp-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e405efe21dcc6446cc11da73098be498861971f1176d366cb12533c08c71c898"
     end
   end
 
